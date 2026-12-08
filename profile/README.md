@@ -1,12 +1,10 @@
-## Hi there 👋
+<p align="center">
+  <img src="ascii_art_logo.png" alt="Maemstorm ASCII Logo" width="600">
+</p>
 
-<!--
+# Maelstorm Linux
 
-**Here are some ideas to get you started:**
+Maelstorm is an **Arch-based Linux distribution** focused on Open-Source Intelligence (OSINT) and cybersecurity.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Built around its own collection of purpose-built utilities, Maelstorm brings digital investigation, intelligence gathering and security analysis tools together in a dedicated Linux environment.
+
