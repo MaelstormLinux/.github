@@ -3,6 +3,7 @@
 </p>
 
 # Maelstorm Linux
+**OSINT, without the fluff.**
 
 Maelstorm is an **Arch-based Linux distribution** focused on Open-Source Intelligence (OSINT) and cybersecurity.
 
